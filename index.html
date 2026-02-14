@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Flores ✨</title>
+
+<style>
+
+body {
+  margin: 0;
+  overflow: hidden;
+  height: 100vh;
+  background: radial-gradient(circle at top, #111827, #020617);
+}
+
+/* ESCENA */
+.scene {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+/* PASTO BASE */
+.grass-base {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 180px;
+  background: linear-gradient(#14532d, #052e16);
+}
+
+/* TALLOS */
+.stem {
+  position: absolute;
+  bottom: 140px;
+  width: 10px;
+  height: 200px;
+  background: linear-gradient(#166534, #22c55e);
+  border-radius: 20px;
+  filter: blur(0.3px);
+}
+
+/* FLORES */
+.flower {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  filter: drop-shadow(0 0 18px rgba(255,182,193,0.35));
+}
+
+/* HOJAS GRANDES */
+.leaf {
+  position: absolute;
+  bottom: 80px;
+  width: 200px;
+  height: 90px;
+  background: linear-gradient(#166534, #22c55e);
+  border-radius: 120px;
+  opacity: 0.25;
+  filter: blur(2px);
+}
+
+/* BRILLITOS */
+.sparkle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: rgba(255, 255, 150, 0.8);
+  border-radius: 50%;
+  animation: float 6s infinite linear;
+}
+
+/* CORAZONES */
+.heart {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  background: pink;
+  transform: rotate(45deg);
+  opacity: 0.7;
+  animation: float 9s infinite linear;
+}
+
+.heart::before,
+.heart::after {
+  content: "";
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  background: pink;
+  border-radius: 50%;
+}
+
+.heart::before { left: -12px; }
+.heart::after { top: -12px; }
+
+/* ANIMACIÓN */
+@keyframes float {
+  from {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(-120px);
+    opacity: 1;
+  }
+}
+
+svg {
+  width: 100%;
+  height: 100%;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="scene">
+
+  <!-- TALLOS -->
+  <div class="stem" style="left: 38%; height:180px;"></div>
+  <div class="stem" style="left: 48%; height:210px;"></div>
+  <div class="stem" style="left: 58%; height:190px;"></div>
+
+  <!-- FLORES -->
+  <div class="flower" style="left:34%; bottom:280px;">
+    <svg viewBox="0 0 120 120">
+      <defs>
+        <radialGradient id="petalGradient1" cx="50%" cy="30%">
+          <stop offset="0%" stop-color="#ffe4ec"/>
+          <stop offset="100%" stop-color="#f8b4c4"/>
+        </radialGradient>
+
+        <linearGradient id="centerGradient1">
+          <stop offset="0%" stop-color="#fff7cc"/>
+          <stop offset="100%" stop-color="#facc15"/>
+        </linearGradient>
+
+        <filter id="glow1">
+          <feGaussianBlur stdDeviation="2.5"/>
+        </filter>
+      </defs>
+
+      <g filter="url(#glow1)">
+        <ellipse cx="60" cy="40" rx="22" ry="28" fill="url(#petalGradient1)"/>
+        <ellipse cx="38" cy="55" rx="22" ry="28" fill="url(#petalGradient1)" transform="rotate(-40 38 55)"/>
+        <ellipse cx="82" cy="55" rx="22" ry="28" fill="url(#petalGradient1)" transform="rotate(40 82 55)"/>
+        <ellipse cx="45" cy="25" rx="18" ry="24" fill="url(#petalGradient1)" transform="rotate(-20 45 25)"/>
+        <ellipse cx="75" cy="25" rx="18" ry="24" fill="url(#petalGradient1)" transform="rotate(20 75 25)"/>
+        <ellipse cx="60" cy="55" rx="18" ry="10" fill="url(#centerGradient1)"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="flower" style="left:44%; bottom:310px;">
+    <svg viewBox="0 0 120 120">
+      <use href="#f1"/>
+    </svg>
+  </div>
+
+  <div class="flower" style="left:54%; bottom:290px;">
+    <svg viewBox="0 0 120 120">
+      <defs>
+        <radialGradient id="petalGradient3" cx="50%" cy="30%">
+          <stop offset="0%" stop-color="#ffe4ec"/>
+          <stop offset="100%" stop-color="#f8b4c4"/>
+        </radialGradient>
+
+        <linearGradient id="centerGradient3">
+          <stop offset="0%" stop-color="#fff7cc"/>
+          <stop offset="100%" stop-color="#facc15"/>
+        </linearGradient>
+
+        <filter id="glow3">
+          <feGaussianBlur stdDeviation="2.5"/>
+        </filter>
+      </defs>
+
+      <g filter="url(#glow3)">
+        <ellipse cx="60" cy="40" rx="22" ry="28" fill="url(#petalGradient3)"/>
+        <ellipse cx="38" cy="55" rx="22" ry="28" fill="url(#petalGradient3)" transform="rotate(-40 38 55)"/>
+        <ellipse cx="82" cy="55" rx="22" ry="28" fill="url(#petalGradient3)" transform="rotate(40 82 55)"/>
+        <ellipse cx="45" cy="25" rx="18" ry="24" fill="url(#petalGradient3)" transform="rotate(-20 45 25)"/>
+        <ellipse cx="75" cy="25" rx="18" ry="24" fill="url(#petalGradient3)" transform="rotate(20 75 25)"/>
+        <ellipse cx="60" cy="55" rx="18" ry="10" fill="url(#centerGradient3)"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- HOJAS -->
+  <div class="leaf" style="left:20%;"></div>
+  <div class="leaf" style="left:55%;"></div>
+
+  <!-- PASTO -->
+  <div class="grass-base"></div>
+
+  <!-- BRILLITOS -->
+  <div class="sparkle" style="left:10%; animation-delay:0s;"></div>
+  <div class="sparkle" style="left:30%; animation-delay:2s;"></div>
+  <div class="sparkle" style="left:50%; animation-delay:4s;"></div>
+  <div class="sparkle" style="left:70%; animation-delay:1s;"></div>
+  <div class="sparkle" style="left:90%; animation-delay:3s;"></div>
+
+  <!-- CORAZONES -->
+  <div class="heart" style="left:15%; animation-delay:1s;"></div>
+  <div class="heart" style="left:75%; animation-delay:4s;"></div>
+
+</div>
+
+</body>
+  </html>
